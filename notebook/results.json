@@ -1,0 +1,214 @@
+{
+ "animals": {
+  "train": 680,
+  "val": 199,
+  "test": 485
+ },
+ "photographers": {
+  "train": 273,
+  "val": 83,
+  "test": 201
+ },
+ "oxford": {
+  "train": 3958,
+  "val": 994,
+  "test": 2383,
+  "val_breeds": [
+   "Siamese",
+   "Sphynx",
+   "leonberger",
+   "newfoundland",
+   "samoyed"
+  ],
+  "held_breeds": [
+   "British_Shorthair",
+   "Egyptian_Mau",
+   "Ragdoll",
+   "Russian_Blue",
+   "american_bulldog",
+   "american_pit_bull_terrier",
+   "beagle",
+   "chihuahua",
+   "english_setter",
+   "japanese_chin",
+   "miniature_pinscher",
+   "scottish_terrier"
+  ]
+ },
+ "trap": {
+  "original photos": {
+   "R1": 0.751,
+   "R5": 0.884,
+   "MRR": 0.813
+  },
+  "the pet is hidden": {
+   "R1": 0.603,
+   "R5": 0.751,
+   "MRR": 0.674
+  },
+  "new place for each photo": {
+   "R1": 0.204,
+   "R5": 0.415,
+   "MRR": 0.317
+  },
+  "new place and new light": {
+   "R1": 0.156,
+   "R5": 0.364,
+   "MRR": 0.267
+  }
+ },
+ "file": {
+  "model_MB": 2.92,
+  "agreement_with_float": 0.9986,
+  "ms_per_look_one_thread": 19.2
+ },
+ "fair_test": {
+  "chance": {
+   "R1": 0.004,
+   "R5": 0.021
+  },
+  "coat colour, perfect cut-out": {
+   "R1": 0.062,
+   "R5": 0.147,
+   "MRR": 0.115,
+   "R1_95": [
+    0.051,
+    0.073
+   ]
+  },
+  "MobileNetV3 as published": {
+   "R1": 0.147,
+   "R5": 0.305,
+   "MRR": 0.231,
+   "R1_95": [
+    0.129,
+    0.167
+   ]
+  },
+  "DINOv2-small as published": {
+   "R1": 0.307,
+   "R5": 0.486,
+   "MRR": 0.396,
+   "R1_95": [
+    0.278,
+    0.336
+   ]
+  },
+  "Kembar without zoom": {
+   "R1": 0.363,
+   "R5": 0.562,
+   "MRR": 0.46,
+   "R1_95": [
+    0.329,
+    0.397
+   ]
+  },
+  "Kembar (as in the app)": {
+   "R1": 0.367,
+   "R5": 0.561,
+   "MRR": 0.462,
+   "R1_95": [
+    0.333,
+    0.401
+   ]
+  }
+ },
+ "gain_over_start_95": [
+  0.194,
+  0.246
+ ],
+ "same_light": {
+  "coat colour, perfect cut-out": {
+   "R1": 0.493,
+   "R5": 0.627,
+   "MRR": 0.559
+  },
+  "MobileNetV3 as published": {
+   "R1": 0.192,
+   "R5": 0.364,
+   "MRR": 0.28
+  },
+  "Kembar (as in the app)": {
+   "R1": 0.372,
+   "R5": 0.593,
+   "MRR": 0.476
+  }
+ },
+ "unseen_breeds": {
+  "random photo of the same kind": {
+   "same_breed_of_5": 0.173,
+   "coat_distance": 19.4
+  },
+  "MobileNetV3 as published": {
+   "same_breed_of_5": 0.912,
+   "coat_distance": 11.9
+  },
+  "Kembar (as in the app)": {
+   "same_breed_of_5": 0.859,
+   "coat_distance": 12.3
+  }
+ },
+ "kind": {
+  "limit": 0.595,
+  "street_pets_accepted": 0.973,
+  "home_pets_accepted": 0.952,
+  "objects_refused": 0.998,
+  "empty_places_refused": 0.812,
+  "cat_or_dog_right_street": 0.975,
+  "cat_or_dog_right_home": 0.977
+ },
+ "spread": {
+  "hub_weight_tested": 0.0,
+  "need_weight": 0.2,
+  "closest": {
+   "animals_shown": 0.927,
+   "share_of_top_tenth": 0.445,
+   "similarity_lost": 0.0,
+   "visits_to_needier_half_vs_even": 0.96
+  },
+  "hub correction": {
+   "animals_shown": 0.927,
+   "share_of_top_tenth": 0.445,
+   "similarity_lost": 0.0,
+   "visits_to_needier_half_vs_even": 0.96
+  },
+  "need bonus (used in the app)": {
+   "animals_shown": 0.869,
+   "share_of_top_tenth": 0.49,
+   "similarity_lost": 0.016,
+   "visits_to_needier_half_vs_even": 1.42
+  }
+ },
+ "by_group": {
+  "cats": 0.355,
+  "dogs": 0.396,
+  "dark coats": 0.372,
+  "middle coats": 0.344,
+  "light coats": 0.384,
+  "pet fills under 20% of the photo": 0.391,
+  "pet fills over 50% of the photo": 0.308
+ },
+ "cost": {
+  "first_visit_MB": 7.6,
+  "GB_per_1000": 7.6,
+  "usd_static_host": 0.0,
+  "usd_if_10_cents_per_GB": 0.76
+ },
+ "money": {
+  "low": {
+   "givers": 4,
+   "gift_RM": 10,
+   "raised_RM": 40
+  },
+  "middle": {
+   "givers": 13,
+   "gift_RM": 15,
+   "raised_RM": 195
+  },
+  "high": {
+   "givers": 20,
+   "gift_RM": 25,
+   "raised_RM": 500
+  }
+ }
+}

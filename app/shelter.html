@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kembar for shelters: set up your page</title><meta name="theme-color" content="#2a1650">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="setup">
+<header class="bar"><a class="logo" href="./" aria-label="Kembar, start"><svg viewBox="0 0 44 26" aria-hidden="true"><path d="M2 25V6l6 5h6l6-5v19z"/><path class="b" d="M24 25V6l6 5h6l6-5v19z"/></svg>Kembar</a><nav><a href="./">Visitor page</a></nav></header>
+<section class="stage"><div class="say"><h1>Drop in your animals. Get a page that raises money.</h1><p>Everything happens in this browser. No account, no programmer, no monthly fee.</p></div></section>
+<main class="work">
+  <section><h2>Your shelter</h2>
+    <form class="fields" id="shop" autocomplete="off">
+      <label>Shelter name<input type="text" name="name" maxlength="60" required></label>
+      <label>Currency<select name="currency"><option>RM</option><option>US$</option><option>S$</option><option>Rp</option><option>₱</option><option>฿</option><option>₹</option><option>€</option><option>£</option></select></label>
+      <label class="wide">Your own payment page (starts with https)<input type="url" name="pay" placeholder="https://"><span class="err" id="payErr" hidden>This is not a complete https address.</span></label>
+      <label>Small gift<input type="number" name="g1" min="1" value="5"></label><label>What it buys<input type="text" name="w1" maxlength="40" value="one day of food"></label>
+      <label>Larger gift<input type="number" name="g2" min="1" value="15"></label><label>What it buys<input type="text" name="w2" maxlength="40" value="three days of food"></label>
+    </form></section>
+  <section><h2>Your animals</h2><p>One clear photo for each animal. The matcher checks every photo and notes what the animal looks like.</p>
+    <label class="slot dropin" id="slot" tabindex="0"><input type="file" id="files" accept="image/*" multiple hidden><span class="plus" aria-hidden="true"></span><b>Add photos</b><small>Choose several at once, or drop them here</small></label>
+    <p class="status" id="status" role="status"></p><div id="pets"></div></section>
+  <section><h2>Try it, then put it online</h2><p>The download is one folder with the whole page. Drop it on any free static host, such as Cloudflare Pages, Netlify or GitHub Pages. To change an amount, come back here on this device and download again.</p>
+    <div class="row"><button class="main" id="test" disabled>Try my page</button><button class="quiet line" id="zip" disabled>Download the folder</button><button class="quiet" id="wipe">Delete everything here</button></div><p class="err" id="todo"></p></section>
+</main>
+<script type="module" src="js/shelter.js"></script>
+</body></html>

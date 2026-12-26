@@ -1,0 +1,7 @@
+.cache/
+.venv/
+kembar_cache/
+kembar_out/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

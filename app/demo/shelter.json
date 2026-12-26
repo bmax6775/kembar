@@ -1,0 +1,1115 @@
+{
+ "version": 1,
+ "demo": true,
+ "shelter": {
+  "name": "Rumah Ekor",
+  "place": "Demo shelter",
+  "about": "An invented shelter for this demo.",
+  "currency": "RM",
+  "pay": "",
+  "gifts": [
+   [
+    5,
+    "one day of food"
+   ],
+   [
+    15,
+    "three days of food"
+   ],
+   [
+    50,
+    "a big step to the goal"
+   ]
+  ]
+ },
+ "animals": [
+  {
+   "id": "kelabu",
+   "name": "Kelabu",
+   "species": "cat",
+   "photo": "photos/kelabu.webp",
+   "focus": [
+    0.507,
+    0.429
+   ],
+   "size": 0.986,
+   "story": "Greets every visitor at the gate.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 127,
+   "looks": "EwnzBgUG8QcB/v0FHAkC8Q//+g0O9wMe5wT/8ff6/w0B/O3gAPXy7/oACQv2DPkCDQcKAQ3/9u378QMF/QH9DPkHAAQACQz39P4REvsG+/37AgQEBQHsBgoO/Av7BPT67REAChf+DPr8+fkF/BYA/u36Dw/57hYQ//v98QLz7AY=",
+   "credit": "iNaturalist photo 614254610, CC0"
+  },
+  {
+   "id": "mendung",
+   "name": "Mendung",
+   "species": "cat",
+   "photo": "photos/mendung.webp",
+   "focus": [
+    0.571,
+    0.493
+   ],
+   "size": 0.986,
+   "story": "Talks back. Always.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 153,
+   "looks": "FggCAgT6/vYO/wML/AoKAwoXAPP/DwT5/f0GAP3rAvUQ9gwC+e4J/xv68/fwC/bu+gUT+vLqBv8FBQQMFgMJ+ff39/sb4Ab0COgF7wUFBQLx5QX8+f/v+vn/A/8KAAEB/AzxAiD88QQA/wAFCwoKC/38CAb9+wkTCQMLBP0J/Og=",
+   "credit": "iNaturalist photo 54165263, CC0"
+  },
+  {
+   "id": "belang",
+   "name": "Belang",
+   "species": "cat",
+   "photo": "photos/belang.webp",
+   "focus": [
+    0.571,
+    0.571
+   ],
+   "size": 0.803,
+   "story": "Hides for ten minutes, then sits on your foot.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 153,
+   "looks": "FP//AAr7CfQAAAAVAP0C9gMLAQgCEAHzAfQGCgL3CPv7AAEF9PD7+RUI8/f7BP30/w8YAP389vz9CgkLCP3/8ef08wMO+AzzEe8B2BgUBwr95P748QDlAgrvBvn6DAQFC/j3/woO6vYAAP/0/REMDPr2DgkE+AsUCf4QCv/+Avo=",
+   "credit": "iNaturalist photo 580834643, CC0"
+  },
+  {
+   "id": "salji",
+   "name": "Salji",
+   "species": "cat",
+   "photo": "photos/salji.webp",
+   "focus": [
+    0.643,
+    0.589
+   ],
+   "size": 0.821,
+   "story": "Talks back. Always.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 12,
+   "looks": "AvEBBAUKA+UPAAwI+gMS7PUCAwAR+/7lDgQT/vX78fYQ+f7+AvciDAz8CwMDCAEJ/v8A9/v9+A75/Pn7CPcQAREBBgQCBAsVB/YKCwUA+BAE9AcGBgoPCf0b+PkT9RX13frw/w77/AcJBQP0+QEHCQD6+xPpDw0K/AYQ/AoPAPs=",
+   "credit": "iNaturalist photo 326624192, CC0"
+  },
+  {
+   "id": "cendol",
+   "name": "Cendol",
+   "species": "cat",
+   "photo": "photos/cendol.webp",
+   "focus": [
+    0.493,
+    0.5
+   ],
+   "size": 1.48,
+   "story": "Purrs before you even touch.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 76,
+   "looks": "DPf2CggTBe/7AAES/QcN+fH3Cgj5//rm/gQRDukE5/YE9v4N9+wHCQ8DAfz3+vwWCgf8AgDz+hHuAfT5BP8PAw75C/wFBREJBwEDBwsF8xEPAhUICAkIEAkZ/vMW8Q8G6gD++wn39P0P9g3z+QACCPMPDBL//RMA9v35CQAQCvI=",
+   "credit": "iNaturalist photo 744346425, CC0"
+  },
+  {
+   "id": "tompok",
+   "name": "Tompok",
+   "species": "cat",
+   "photo": "photos/tompok.webp",
+   "focus": [
+    0.429,
+    0.589
+   ],
+   "size": 0.821,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 18,
+   "looks": "8uz78PL+A/r+CAr0DfgC+hUX/wkPBAoAEAL7/QrzCRIO/Pvx+f4f9P3x/Q4T//kHEgoI+gICBQYM9gzwAAEOBf0K/vr4FxENAO4MARb+/vsFDvUIAwP8+vwLAwX0BfL+6hr3+wr0ChT9/QYMDQcHBvb8/QjuEf/5DP356hMGA+0=",
+   "credit": "iNaturalist photo 200501762, CC0"
+  },
+  {
+   "id": "teh",
+   "name": "Teh",
+   "species": "cat",
+   "photo": "photos/teh.webp",
+   "focus": [
+    0.507,
+    0.5
+   ],
+   "size": 1.111,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 27,
+   "looks": "4fn58/zx8QP9DvHtGQX3CAUK+AEP8PcBD/AT8wfxDAX+/fX3DvsRAQL3FA0MAOsABwECAQ7+BAwB//X2CvgF/QAN/uf5Dvz2BOME8Q3+9foQ/f3//gj9+Q7yBQgVDPf8AQYB/vr7/QsVDQX+BQTz//n0AQQCAv3/Cu3s6RLrDv8=",
+   "credit": "iNaturalist photo 75429961, CC0"
+  },
+  {
+   "id": "oyen",
+   "name": "Oyen",
+   "species": "cat",
+   "photo": "photos/oyen.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.657,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 153,
+   "looks": "7fUE7wL8BvYCBv/uEQT+AwIiAe4G+Az7APcJ7w3yA/cT9wL2DfgWCwH2ERAJAvsFGAUM/QP+/fsADfrg/PQPBwX6/Av/EQ7/DusCCRIOD/0OBw0G9g8ECAYHCgwN+AIB+AQJCQD2AgMADgAV9v0H/Qb9FA32BPsPAALy8CD7BAM=",
+   "credit": "iNaturalist photo 279241953, CC0"
+  },
+  {
+   "id": "kopi",
+   "name": "Kopi",
+   "species": "cat",
+   "photo": "photos/kopi.webp",
+   "focus": [
+    0.571,
+    0.429
+   ],
+   "size": 0.657,
+   "story": "Greets every visitor at the gate.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 36,
+   "looks": "CAX/Av4E+ecMDAsF8f4V7vYADP0P/w/2BwMM+wD47OT+9gf4BOoMDAz/DP8H/fURB/r9AgP3+RH2BADzA/D/CA3sDAcECBsQCvgPEQgMABAO+AkE+xIQDAoWC/AP8g4H5f30AwUCAf8G9gT59AMGD/v4AQr0/hMT/wUNBwQNAPo=",
+   "credit": "iNaturalist photo 445214653, CC0"
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "species": "cat",
+   "photo": "photos/mango.webp",
+   "focus": [
+    0.571,
+    0.507
+   ],
+   "size": 0.986,
+   "story": "Watches rain like television.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 153,
+   "looks": "/ez99PgECfj3Bwj8Gg0K/fsLBvX3Bfb3EPIF/vL49PkJ+v35B/EaBQzyFwgUCAESBAD4+hkH+AP2//Lt9gYVBQX//voAHgIODvIMAxEF/wwQBxUSBAUJAP8GAA0P8wn86/4B9QMA8wIF/ggI/AYMAgvv+Q3wDQwI+f768Rr6DgI=",
+   "credit": "iNaturalist photo 736031527, CC0"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla",
+   "species": "cat",
+   "photo": "photos/vanilla.webp",
+   "focus": [
+    0.5,
+    0.493
+   ],
+   "size": 0.986,
+   "story": "Hides for ten minutes, then sits on your foot.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 76,
+   "looks": "8u/3+OrxCwP6DgL9DgD99QP9AwIG/wT2BQH99/H0+QoCAv4CCAYZAgX5AwIUAPYJBgvsAQj/+hr6BO/jAPX69A/6Be74JB8MBfEHAgX89wgOCgoUBP8P9QIHBwMJAP767xT0CAz28gsQ+Qb9DgUIAfz77gPwDQn88Pbr+Q4GAgo=",
+   "credit": "iNaturalist photo 24004066, CC0"
+  },
+  {
+   "id": "arang",
+   "name": "Arang",
+   "species": "cat",
+   "photo": "photos/arang.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.095,
+   "story": "Purrs before you even touch.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 12,
+   "looks": "FwQC9PUF8fkBAP4BBfsHEAYc/+8RCgUM+wD4Bfzx/P4O+QTlAfIMBwf1+w3+BQH9/QoO+f3k/AH++AgECwIWC/n9AgsQ9RgJBfQFCf8QDf/09gX+Dfv8/PoQBAfxBvoG6xvyARfyBwH3AgIjCAMP+wf7GAj3+QIVAQgIAAkH9vA=",
+   "credit": "iNaturalist photo 530124506, CC0"
+  },
+  {
+   "id": "pasir",
+   "name": "Pasir",
+   "species": "cat",
+   "photo": "photos/pasir.webp",
+   "focus": [
+    0.438,
+    0.571
+   ],
+   "size": 0.876,
+   "story": "Has one favourite box and defends it.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 36,
+   "looks": "HAUBCvkC/Pz+BfsI/AcIAAAJBwEMDP0IAP0ADPDxA/YB/wbw7fL3AxIJ+gL6Cvz99ggI/vzl9wEDAhYgEwcL+eL19wIQ7wQDCvsL8gMKBgjz5/n4A/nt+Pb8Cgb7AAcG9f/t+iIA+fr4+xcK/RQSBAMACwgD+xATCfYQCgQF9fY=",
+   "credit": "iNaturalist photo 360016512, CC0"
+  },
+  {
+   "id": "sago",
+   "name": "Sago",
+   "species": "cat",
+   "photo": "photos/sago.webp",
+   "focus": [
+    0.5,
+    0.569
+   ],
+   "size": 1.15,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 12,
+   "looks": "/vz4CAMR+vAGAAsE9QER9PEKB/r5/wr8AAYF+vv74vX69gT/Ev4VBQL2BgP8+PgNFAD1CfwE/gfw//rq7vr+ECL4EAr1CwkOAAAHIAYM/RMMDhoM+QkbHQgPBvwI5Q7/7//8/f3///YD/QP5+Pr5BfcLCwj9Ag/4/AD7AvkHCgE=",
+   "credit": "iNaturalist photo 280884936, CC0"
+  },
+  {
+   "id": "domino",
+   "name": "Domino",
+   "species": "cat",
+   "photo": "photos/domino.webp",
+   "focus": [
+    0.571,
+    0.5
+   ],
+   "size": 0.821,
+   "story": "Purrs before you even touch.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 9,
+   "looks": "CfsR8fkJ/vX/Ff318e8TCO4AE/cI+PrzFAwIBggL8On36gAJA/IAAAT4/vYA9eUBBeb/EQIDEB34BgL2+P78BwX9BP79+wQC8PIKBgv8+Ab0CfkE/gQM+goUEesEAQcA7fYB9/AEChkO9Q0CC/7v/QoH/frvCAMIDgf9E/QD9/k=",
+   "credit": "iNaturalist photo 108506312, CC0"
+  },
+  {
+   "id": "kunyit",
+   "name": "Kunyit",
+   "species": "cat",
+   "photo": "photos/kunyit.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.877,
+   "story": "Purrs before you even touch.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 12,
+   "looks": "+foC/P4ACvb2+/D+CQ8D9PkcCw0TDPn4BeoCDPPvEvUHAwUDAPX5GQf+AgoNC/8LDwEJAAHy8/T/Bwf/DgUSB/n6CQP5+QgTHO8G8RQXDQsL+AUH/Pz/CAQD/AL8+wr67fntAQEO9usJCQwI+P8UDhDqDA8A//oE9u4N+g8JCvQ=",
+   "credit": "iNaturalist photo 235170787, CC0"
+  },
+  {
+   "id": "kuih",
+   "name": "Kuih",
+   "species": "cat",
+   "photo": "photos/kuih.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.095,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 27,
+   "looks": "4/H9A/4FAf8A/vvvCwT2BQYMEvwI9/b+DfoM7wUECAAC8woP//f5EQD5CPf+//T/Evz8BwsJ/fsE/u71CAP+DgwCCOb+Cfz8//IJARjzAAgQDwUMCwcTACL2CgcY+A8GBPkHBO8D9QMTAhMCAffoCwX99Pz/AfoA/e7m4hD1Cfk=",
+   "credit": "iNaturalist photo 540486887, CC0"
+  },
+  {
+   "id": "satay",
+   "name": "Satay",
+   "species": "cat",
+   "photo": "photos/satay.webp",
+   "focus": [
+    0.589,
+    0.5
+   ],
+   "size": 1.095,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 153,
+   "looks": "HAHwAQUU9wf6DAQJBQ8KAPwG8wLzBPcW+v3/+OAA/vUF+ADy8PT07AgPCQb+E/v9+/7/Ev/q9PP5BvwEAhAEBPryBgH3/Q35+w0PDPkN/RLk+v0T/v72AQACAAn4+wv/5BPvBAsI/vT/+RH8Ahn7/AgJBAP18BcH+fgBAgX66As=",
+   "credit": "iNaturalist photo 363611570, CC0"
+  },
+  {
+   "id": "daun",
+   "name": "Daun",
+   "species": "cat",
+   "photo": "photos/daun.webp",
+   "focus": [
+    0.429,
+    0.671
+   ],
+   "size": 0.657,
+   "story": "Purrs before you even touch.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 112,
+   "looks": "9Qv7BPby9wz2/fPyFxj28QwA+xsRAgQT/v33/v30CQ0A/+7vEAvz6+oJCAMTDfD+EhIDCvj7CfYJAf7yCvT6APkHA///+Qb96/MT/AUA+fsK6/YB8P30//kKAPj/DPr4+BH2DAwGFQMJ8/n4DxD8BPj5Bf759Bn7C/H97fr2+AQ=",
+   "credit": "iNaturalist photo 555882995, CC0"
+  },
+  {
+   "id": "malam",
+   "name": "Malam",
+   "species": "cat",
+   "photo": "photos/malam.webp",
+   "focus": [
+    0.5,
+    0.507
+   ],
+   "size": 0.986,
+   "story": "Will trade a head bump for a biscuit.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 40,
+   "looks": "Cfz39xMK8+0AAAAiDhoA+fkP6gUJAP74+/cK/fvn+PT++gQADPAA9fcFBQcHDgr9EAcHAvn/+vL7A/X8/P0HAv3uB/8K+hD5CfAC/f8Z/xTr7f8PB/MFAAX3AwX79g395hXr+g//8uoDBwb0BREPAPbxEf7l/gcB8P75//wF/gE=",
+   "credit": "iNaturalist photo 476519961, CC0"
+  },
+  {
+   "id": "susu",
+   "name": "Susu",
+   "species": "cat",
+   "photo": "photos/susu.webp",
+   "focus": [
+    0.571,
+    0.571
+   ],
+   "size": 0.585,
+   "story": "Hides for ten minutes, then sits on your foot.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 54,
+   "looks": "+vEQ9/4OAPb3AAf9+P8F/gXzEv37/fnzGvoDBxENAv384gEVAPQD+wUIAvb37vP6BQ8CEQgGDBX78wT/DAoDCAUECfoW/Q/+9e4N9xzxA/75AQYED/UNBRMBCe4UAA4N/voH/v36/A4D5x79AAfoDPwQ/wT4DxUN/QH6+f0ABPY=",
+   "credit": "iNaturalist photo 268138450, CC0"
+  },
+  {
+   "id": "harimau",
+   "name": "Harimau",
+   "species": "cat",
+   "photo": "photos/harimau.webp",
+   "focus": [
+    0.507,
+    0.5
+   ],
+   "size": 1.314,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 90,
+   "looks": "8vnsAwPwAArxEQICCwT3BAoZ7w8D+AYO+e0D9A/6BgX4++z4AgLw9gMKAAoNAvv3/hID//sH/AEJDf/79fYCBwMI/wH+DiD2Auru4QkC/QEF9/sR4gHtBxD7CgP9CuIFCAsDBPv9AQH+E/4F/v72Avv1Ew4HAwEDA/f74RX1AwI=",
+   "credit": "iNaturalist photo 19968586, CC0"
+  },
+  {
+   "id": "batik",
+   "name": "Batik",
+   "species": "cat",
+   "photo": "photos/batik.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.821,
+   "story": "Talks back. Always.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 27,
+   "looks": "FgkHAe8CAAAF//UH6fEIAfv+BgYIDPEMBwH4GPb1CgL7/AX08vz3/QELBv73C/MB6AcDCfT2/hERAgsgDvb7++cG9wsG7/4D7gEC+P7++w366u3zB/Lw7uQGCvr2BwT89fz5BRQL/wIHCw0LAxUA9AUCCQP5/AoKDgURD/UP8P4=",
+   "credit": "iNaturalist photo 575205180, CC0"
+  },
+  {
+   "id": "lada",
+   "name": "Lada",
+   "species": "cat",
+   "photo": "photos/lada.webp",
+   "focus": [
+    0.5,
+    0.571
+   ],
+   "size": 0.635,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 0,
+   "looks": "/v0D9AIG7B/5Av0BEg3xDg72+fzoBOoWDQf2+wIFART5+vv7/P7x2//9C/4IAwcGBwr4DxMKAfgB9fwCBRL//fUJ9QoN/f3p+wIM/f74Bfjy8QYHDu33//bzCQn2F/wJAAMPBhMBCAcC7g8HAhUGA/oHA//++hEEBgkL9fjp7wc=",
+   "credit": "iNaturalist photo 487041207, CC0"
+  },
+  {
+   "id": "rotan",
+   "name": "Rotan",
+   "species": "cat",
+   "photo": "photos/rotan.webp",
+   "focus": [
+    0.429,
+    0.507
+   ],
+   "size": 0.986,
+   "story": "Greets every visitor at the gate.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 30,
+   "looks": "DPT7/PP1/QPrDQMRAQACCAwN8gzzCvr8//T0Dvf/Dg37+gb59vQA9hcM9AICAPX2/xgE8wLzABP8DRIeBQ4B+fEK8gMOABwE/+8D4QYG+AX09voLAfft9v/0A/z0C+0EC/r/+xP88gQBAgUMAAoP+vj7HQcQC/8OBQAXBv3/AAU=",
+   "credit": "iNaturalist photo 310456175, CC0"
+  },
+  {
+   "id": "bulan",
+   "name": "Bulan",
+   "species": "cat",
+   "photo": "photos/bulan.webp",
+   "focus": [
+    0.571,
+    0.64
+   ],
+   "size": 0.721,
+   "story": "Greets every visitor at the gate.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 54,
+   "looks": "/PoI++gA9QkLEgoL9wwH/BUFB/j7+woKCvjx5un1/QIM/AzxAPQUAAUHEwgO//cRAwrzAvzx/Q8DA/zzC/Lz+hL89QTuChYQCPwGFfoPAAYOCAseBBICAP0IF/4IBfcD7Q3wBhPz//oPAgARAPcDAP8N/xL9CQMG8/P++AoH/QU=",
+   "credit": "iNaturalist photo 584974779, CC0"
+  },
+  {
+   "id": "asap",
+   "name": "Asap",
+   "species": "cat",
+   "photo": "photos/asap.webp",
+   "focus": [
+    0.493,
+    0.5
+   ],
+   "size": 1.48,
+   "story": "Purrs before you even touch.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 135,
+   "looks": "BAb+Df8EB/QT9gMM+hMM9REPBAATBAIBAP8G+fPvB/QU/gL7+gAEAxEE+/35Cfr97QcBAO3p+QAM/fr+G/wG/wj7CAYC5RIDAvUC+wP6/BD+6v0D8vv/AfMQ+vwH9Aj75Q/kCR79/v0KCQoDBwwADwP6+xPu/xQK/fwH6w0Q9eo=",
+   "credit": "iNaturalist photo 256672868, CC0"
+  },
+  {
+   "id": "halia",
+   "name": "Halia",
+   "species": "cat",
+   "photo": "photos/halia.webp",
+   "focus": [
+    0.5,
+    0.589
+   ],
+   "size": 1.462,
+   "story": "Purrs before you even touch.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 67,
+   "looks": "APvp6hL2/evzB/4ACgEB+u0T7wAT/QH7/fcPAA7z/Pfs/Or4DP4A+wP7DQYI9fj6/A4D/QEA8gUBGf396fcG/wYJ9/oEEw78BOnz7gQJ//73BP8A4wj8/hPs9/8E+e748wQJ+O8G9/0LD+oC+AH//ATsEgX6BfwH/xD67RP0DwU=",
+   "credit": "iNaturalist photo 523095237, CC0"
+  },
+  {
+   "id": "melati",
+   "name": "Melati",
+   "species": "cat",
+   "photo": "photos/melati.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.821,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 81,
+   "looks": "/Pf++e8NB/YRDP/19PAMAwf5CfMc+f77FAsG/AoC9f4A/wL39/0S+gf/APzx/O/8BQL4D/j4DRkD/ATvFPH5+vv4//r3AQ37+P0VCQzu+wUB8fwCAvgB/AoQDPUFDAQH5QHsBQz5CBcF8x8DEw3x/AIEAArtEw0KFPX/+A8O9P4=",
+   "credit": "iNaturalist photo 341033612, CC0"
+  },
+  {
+   "id": "bintang",
+   "name": "Bintang",
+   "species": "cat",
+   "photo": "photos/bintang.webp",
+   "focus": [
+    0.589,
+    0.5
+   ],
+   "size": 1.233,
+   "story": "Sleeps in the food bowl if you let it happen.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 36,
+   "looks": "Bff5+/UFBALz/fX9GfX9/xT1Bf/+C/PyCgsFCwUA+BUA/vbo8vMS7gX5/QAICfcGAhH/9RQJ/AkG5/z6CAIEBOcI+gIREQv4/PYN+BLv9QES9QL4F/7y7gEI/v/8EQII9wUHBxUBCBcF6v38AxkIB/P3/AX3BBMSEfwEAwTz8gU=",
+   "credit": "iNaturalist photo 354189943, CC0"
+  },
+  {
+   "id": "kicap",
+   "name": "Kicap",
+   "species": "cat",
+   "photo": "photos/kicap.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.15,
+   "story": "Purrs before you even touch.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 18,
+   "looks": "GPb1/QsL9vYAAPwBDAcOB/ke+gUI/AgN7fsH5O/5AO8K9gr2+OfwDAQMCAjwFAD0+fgLBfTnBO7+DQD/CAMKD/v3C/YE7Bb99/sJCPwI+Qbp+/8E/gPsAwkE+wkI9wAA5RbrAgj6Avn+BAUQBwL4+Qv1DgP28wQN+QHy+A/9/fk=",
+   "credit": "iNaturalist photo 299154441, CC0"
+  },
+  {
+   "id": "oren",
+   "name": "Oren",
+   "species": "cat",
+   "photo": "photos/oren.webp",
+   "focus": [
+    0.429,
+    0.571
+   ],
+   "size": 0.657,
+   "story": "Talks back. Always.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 27,
+   "looks": "9fwF/wTzAPoD7/n1Ggv57vUGDAwd//kF/v4GAQb7HhIG/fH/FAXpCOcAB/cADf3xDRQG/voS9PXw//oB8fn9DgISBPgFAwAA7fYGBRPyAAUH/gL2A/cQCgUJ+AUO+QHt/v8PD/sU9v8N9gL6+gLrDP/qAPjw+g4D8gD75QT6AgM=",
+   "credit": "iNaturalist photo 334522360, CC0"
+  },
+  {
+   "id": "butter",
+   "name": "Butter",
+   "species": "dog",
+   "photo": "photos/butter.webp",
+   "focus": [
+    0.5,
+    0.507
+   ],
+   "size": 1.314,
+   "story": "Runs in circles when the leash comes out.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 0,
+   "looks": "6Qb1Cwz///gIDQQU7xkHBAj99+rz8gb7Cgj3/wQMBesC9gsW/PsM/xISAvvv6gL+//z3+QTtAxb+/P8KB+0I7hcICe4OCvgFEPjvAP/+Bwn4AQQUBQETCg/vCQUQ8wEGAPcM9AD8/Pb4/gIA+PDtB/YJ5xAOC//8/PsE9ADzAwE=",
+   "credit": "iNaturalist photo 44931206, CC0"
+  },
+  {
+   "id": "singa",
+   "name": "Singa",
+   "species": "dog",
+   "photo": "photos/singa.webp",
+   "focus": [
+    0.5,
+    0.571
+   ],
+   "size": 0.657,
+   "story": "Runs in circles when the leash comes out.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 90,
+   "looks": "6wYCCv/6B+EN9gDv9wwC8wMI7/YP8vEL+f4G/QICCwAG+QPuDhMACvXxBQ72CffpCvD/7Qr59gEHBwEIEgsQDQEMCPr2BfoH+v8IE/3/EQj4BPYMBAEO9QoF/PQF/P/z//QE+fkADQP1Dv8KG/7s/hbx9vkBC/cF8u4I7wnu6Q8=",
+   "credit": "iNaturalist photo 563276217, CC0"
+  },
+  {
+   "id": "serigala",
+   "name": "Serigala",
+   "species": "dog",
+   "photo": "photos/serigala.webp",
+   "focus": [
+    0.429,
+    0.429
+   ],
+   "size": 0.657,
+   "story": "Leans on people. Heavily.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 9,
+   "looks": "8fH3AAf2/vQSFQr96QoJ9wAO+vcG7AUCBgUT8vv+9vz+8P3/8O0M8xz7Av388fAD9gHxA/ft+xsKEgMGB/gJ+BQG+PX4/xH/Df78BP77CALv/v0V7ggN+Qr/EP8T+/ME4v75/A3p/A4JAP0JBQjo/QMJ9wQBBgYQAwwG+RD99/4=",
+   "credit": "iNaturalist photo 78388428, CC0"
+  },
+  {
+   "id": "kabus",
+   "name": "Kabus",
+   "species": "dog",
+   "photo": "photos/kabus.webp",
+   "focus": [
+    0.357,
+    0.5
+   ],
+   "size": 0.657,
+   "story": "Slow to trust, then never leaves your side.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 0,
+   "looks": "Egv9BPYDCPr05foNCRP4ChMN/vL1EfoXAPr0CwELBvkF7vf7Bwfw//kC6wv0DPjpABER9wruCP8B8u79FA8QBfb9Eg0VAAcB8vz/BQcLC/gA8f8IC//4/vn9/Pb3/gQFDhUM/AL6Avv0+gT9GwgADQEHB/wL/yEE8/AC+P8A7vk=",
+   "credit": "iNaturalist photo 204387993, CC0"
+  },
+  {
+   "id": "roti",
+   "name": "Roti",
+   "species": "dog",
+   "photo": "photos/roti.webp",
+   "focus": [
+    0.571,
+    0.5
+   ],
+   "size": 0.657,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 102,
+   "looks": "4wUB/Qf1+vcJEwL15gME/gIRAvwM6wMN/gAAABAADen99gf6/v/3Bw4ADBQD+P/+++gDBgDy+AoECA0FBPYS+PgIBvvwBPgFEQn6BgUWDv799fQN9f4HCxPrFgsHCP0B//H+9uoMAe/tEAcHAP/qFAj98AcDBvcDC+8R9RPxAAc=",
+   "credit": "iNaturalist photo 241262186, CC0"
+  },
+  {
+   "id": "beruang",
+   "name": "Beruang",
+   "species": "dog",
+   "photo": "photos/beruang.webp",
+   "focus": [
+    0.571,
+    0.5
+   ],
+   "size": 0.657,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 36,
+   "looks": "BQj9AwsM+gf9CwwT/AoF+wwB9QL/7vsZ8fXxAgAKBvbz8/n0CQn18woBBRX++RD++PkJ/RD1/fn7+AwZAxEXAP4LCgsNCwMECQoACPYQFvDr8P0OBfP1BwbzBgf5AfII+PwG9Ab2A+XnDgcM+gkD/AAABRAOBA8E/v8l+/v2+Ak=",
+   "credit": "iNaturalist photo 584514738, CC0"
+  },
+  {
+   "id": "awan",
+   "name": "Awan",
+   "species": "dog",
+   "photo": "photos/awan.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.027,
+   "story": "Knows the sound of the biscuit tin from anywhere.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 30,
+   "looks": "EPPz8Ab7+Pb88wsN/AoICAQZAO8C+wQIEgv/BuoK/wMH6/sA+vMJ+A0C9wX6BQD+7hD6+f7+8xAE/fsZAxQP/R0cEgj4+AwZ+vn4AQf6+ff1BgQVCQEPEf71+vf8/PYL7xAGCAnt9fwVAQEG7/r6BAEG+wULCAMK8AMK8wD/De8=",
+   "credit": "iNaturalist photo 616260477, CC0"
+  },
+  {
+   "id": "milo",
+   "name": "Milo",
+   "species": "dog",
+   "photo": "photos/milo.webp",
+   "focus": [
+    0.571,
+    0.357
+   ],
+   "size": 0.657,
+   "story": "Slow to trust, then never leaves your side.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 36,
+   "looks": "DAMTA+0A7Rb6BwkL9xH1+QP46QL8/gQS/v7nBO0E/voI8f70APQCCAT/BAsO9/f7EQ34Agzf+AII9/z/EBEV/vL8CAgVAAMDAfn6CPMN8/fy9QIQHP0J8QMBDv34FAkCBgv/9AvuAu3/DPoFGPT+AwsIEwH9/P/5AOsE+fAEAgA=",
+   "credit": "iNaturalist photo 171307673, CC0"
+  },
+  {
+   "id": "lemang",
+   "name": "Lemang",
+   "species": "dog",
+   "photo": "photos/lemang.webp",
+   "focus": [
+    0.571,
+    0.571
+   ],
+   "size": 0.438,
+   "story": "Knows the sound of the biscuit tin from anywhere.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 54,
+   "looks": "FRMPA/n4/BcMDRT18P4E//j5APYDCREcBhTl/fwFAugG9Pnt9PvyAA8FBvgH8PYFAQz/GgLs+Qn++Qv+BwIK9e0DCBIE7vP++AL9BPcB9/j25QMAAPgJB/0FFQz8DQQB+fsHCwn9BPT++wYCA/jrCw0R9wT6/w8IFvkS8/QBBPg=",
+   "credit": "iNaturalist photo 611903790, CC0"
+  },
+  {
+   "id": "joget",
+   "name": "Joget",
+   "species": "dog",
+   "photo": "photos/joget.webp",
+   "focus": [
+    0.5,
+    0.429
+   ],
+   "size": 0.438,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 15,
+   "looks": "+foABPYGCvoJ+/sC5/D6BwUKEf39/f4R+QTqAfoB/PT+6v/y9PkM+wbn8Rnz9/UA8u/+CPz2BQwO+QMM/QcZB/4BDfL9B/0OARL4DAEGCAAF5/cNCO337AbxGQUE/wME/f7r8/79A/b7Dgb5IQD3+g8C5fH+BwD/A+oCA/4E+fc=",
+   "credit": "iNaturalist photo 279059255, CC0"
+  },
+  {
+   "id": "gelap",
+   "name": "Gelap",
+   "species": "dog",
+   "photo": "photos/gelap.webp",
+   "focus": [
+    0.562,
+    0.429
+   ],
+   "size": 0.876,
+   "story": "Carries a stick everywhere, just in case.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 15,
+   "looks": "/vgH/BEP/f8MAfcF/Ar/BfQU8AoD/PYO/wvz8v/7AekL8AsCBgH7//8EBQn/CQT/AvcGE/P+AOgGAfj5DgEL8/r9Bw0A6f34BAX+A/kJ9f/y3fUSBtz1Bfz2DQIHCxkA6wLo9/gHAOb+DBL6FPr4ABX7/Pvz/gb2/+kC8AIE/wE=",
+   "credit": "iNaturalist photo 111107924, CC0"
+  },
+  {
+   "id": "karamel",
+   "name": "Karamel",
+   "species": "dog",
+   "photo": "photos/karamel.webp",
+   "focus": [
+    0.643,
+    0.429
+   ],
+   "size": 0.754,
+   "story": "Carries a stick everywhere, just in case.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 40,
+   "looks": "7Ar9C/kGAwUCAv//9PcL+/3+BwMM8gwV7/zs/wIACfD8Af7wBAcBCQ/5BBEABAYF8O/9BArvB/8A9BIOBwYa/QMMGPH4/vAPBgEEAPcJAvoD7/gIBPj9CAv2CRcLBQP8+/jw9/8DAOPvCwsOBPTuAg3t7AUUBwD4EvIk/fz+EQI=",
+   "credit": "iNaturalist photo 194776843, CC0"
+  },
+  {
+   "id": "senyum",
+   "name": "Senyum",
+   "species": "dog",
+   "photo": "photos/senyum.webp",
+   "focus": [
+    0.5,
+    0.429
+   ],
+   "size": 0.876,
+   "story": "Sings along with ambulances.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 81,
+   "looks": "Aw0JDfX6/xEFChD95wXu/fP69gn7/w4T/BHf+fsI+PD88gDx/QT0BPv4+gUJ7goGDg31EgDy+gIH/wbzAQgE/eoDCQwS/Pb8BALxAuf4+ev57AgECusJ+QX6E/gCEwMKBf8PAP74/un7AP38EOT/CgUMAfsLAPz/EPUJ8+79DwE=",
+   "credit": "iNaturalist photo 61083481, CC0"
+  },
+  {
+   "id": "boba",
+   "name": "Boba",
+   "species": "dog",
+   "photo": "photos/boba.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.022,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 67,
+   "looks": "7/ruDvwABQwEBhkB+gn18AAC+ALz+Q8G+vv/6gEI7v7/+gEDBQ///gH+//gI+fv9FxHs/wb8/AP5De3p8f/u9iP6A/sHHxQAAQD6B/n2Af//DQwW/w4VBxIIBgAI+QH/Bw0H/vTw+/sIBvf9Cur3AAESAAEOBQf09vnp5Qb9BQw=",
+   "credit": "iNaturalist photo 255248842, CC0"
+  },
+  {
+   "id": "rambut",
+   "name": "Rambut",
+   "species": "dog",
+   "photo": "photos/rambut.webp",
+   "focus": [
+    0.411,
+    0.5
+   ],
+   "size": 1.095,
+   "story": "Leans on people. Heavily.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 36,
+   "looks": "ChP76Pvo9wgGDQD/AxH2BwMO/dn+/wgXBwv6Af3++vf7+P3p9AH89wIDDRH7/QLy/goDAg3i/xUDBPsDDPgR7PgB9wz3B/X49wULDPEFBOf59AMB/gMC9vLpFQMHD+wD/AUNBxDyAQD5/QMK/w33AQYG9AcFBAYW/f8O9wL06wQ=",
+   "credit": "iNaturalist photo 161868457, CC0"
+  },
+  {
+   "id": "hitam",
+   "name": "Hitam",
+   "species": "dog",
+   "photo": "photos/hitam.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.877,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 18,
+   "looks": "/RAHDP3/DAMK/gT97Qr5EQMEAPr7CREO+APn+f79BOUDBQ8G8QH2CwkL9gr08wwD+QEIDPHiC/4D+wj4DPQV9Pn0Cv747fn2CRDy/e0L/wAG8/wB/On+CP/yFgkEAf8CAv/5//X3AujtBhAJFPD1Dg0N9xAGCgHvBer78P0KEPY=",
+   "credit": "iNaturalist photo 222436204, CC0"
+  },
+  {
+   "id": "gebu",
+   "name": "Gebu",
+   "species": "dog",
+   "photo": "photos/gebu.webp",
+   "focus": [
+    0.5,
+    0.429
+   ],
+   "size": 0.821,
+   "story": "Slow to trust, then never leaves your side.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 36,
+   "looks": "AAv6DRIQCvoW4/r9/hHyB+7/7fT8BPcL+wj7+f8C8+4D+w0BBAcGA/b7//vkBf/iBwAIAAP3CesU/uv7Ff8E/g38FwII6+34+f8BBuz59AX97f0EBPAI/QTv9f8I9BXx+QL9A/wA/+0BDv70H/z4/Ab69wL5AgT99u3+/PT8+f8=",
+   "credit": "iNaturalist photo 590660757, CC0"
+  },
+  {
+   "id": "komet",
+   "name": "Komet",
+   "species": "dog",
+   "photo": "photos/komet.webp",
+   "focus": [
+    0.643,
+    0.571
+   ],
+   "size": 0.493,
+   "story": "Leans on people. Heavily.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 40,
+   "looks": "+vwH9/oMEgMf9gX6//748fj/BAII9P0R+xDh6vgCAgr/9gP4AwT1/Pj+BvXs/P39CAcFEAwNAwAJAPj2BAfp+xALBAPyBQYD7gcJH+/0BPP9DPkIEvj+CwECBfj6DwD96QANDfb6CPoO/vQJDPfr+hQT6f79CgkN9Pr57O/69hE=",
+   "credit": "iNaturalist photo 725115484, CC0"
+  },
+  {
+   "id": "kancil",
+   "name": "Kancil",
+   "species": "dog",
+   "photo": "photos/kancil.webp",
+   "focus": [
+    0.5,
+    0.571
+   ],
+   "size": 1.169,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 45,
+   "looks": "Af8H/fT29Qn9Fg378AT+/fcB9wgR+wkQBBPwAe4H/fcC9QT19PIADQQOCggW+QINEQ/+D/rj+ArzAAH5DgQU9fUCDQj19/4C+wYGC/cW9Pv9/f0QEQMUCQ8JEwUCDQIC9QD/AgHv/vT//xQECe7uEAoZDAr5Cfj3Au/86f4LEvk=",
+   "credit": "iNaturalist photo 116465424, CC0"
+  },
+  {
+   "id": "mata",
+   "name": "Mata",
+   "species": "dog",
+   "photo": "photos/mata.webp",
+   "focus": [
+    0.5,
+    0.571
+   ],
+   "size": 1.46,
+   "story": "Carries a stick everywhere, just in case.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 18,
+   "looks": "BfoJDfcK/wgE7w0I9wr0AwYL8vz+BA4L/P/n9Of+/fQK8gjs8/gGDwX5+Ab8+QYEBgL9/Anw9+4V/v/7DBQICvb7DhAI+AcKEQL1CO8D+Pf/+QINFvb69AX1Dvn0CgYN/gn38/ry+uYADfELGuQDABT//PsK++0A+ur+8PMABPQ=",
+   "credit": "iNaturalist photo 485444559, CC0"
+  },
+  {
+   "id": "pandan",
+   "name": "Pandan",
+   "species": "dog",
+   "photo": "photos/pandan.webp",
+   "focus": [
+    0.571,
+    0.507
+   ],
+   "size": 0.987,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 24,
+   "looks": "8gD88gD1Du/59v8ACBsMGAEWAeYAAAUJGBMBEAULB/8B8/j9AgUH9AkQAwz2Cf4B/AH+7gQICRn+A/cCA/oT/gsUEQLx+/sA9OYE+Qj/APoFAfMR//sJEwHwFPf/+vgA+wUOAPcF/wUD/xX19wfoEgH+4v8BDgoG/gQQ+ADt+/Y=",
+   "credit": "iNaturalist photo 532948370, CC0"
+  },
+  {
+   "id": "kacang",
+   "name": "Kacang",
+   "species": "dog",
+   "photo": "photos/kacang.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.333,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 18,
+   "looks": "5xMJD/f6/wYLDwz27AP9BAcF//YA9RUUCBL18BQE++4AAAj0///+A/kA/Qz25/MDGPj+C//z/xX//wb8AOr8+wAIBwfyD/r9Awb2GPsBDPoS/AUM/PsNDgz4Ivr9//UFAvIM//ACDfXwDAb7/vPxCPoN8REEBfgDFOwB8QH4AgM=",
+   "credit": "iNaturalist photo 227214109, CC0"
+  },
+  {
+   "id": "riang",
+   "name": "Riang",
+   "species": "dog",
+   "photo": "photos/riang.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.0,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 30,
+   "looks": "EgYF+gLv9wsGDBf+8Ar3/Pr49f79CREOBRXm+PgEAvoD/PL39Pzz8woF9vIO8gT8AR78FAHr8gD+/gX5BRMA8eoE+gEL8QDw/vj1+fP79+/w6AIDAvYNCAMDCQL3Fv0FBf4PBwP7AfsO9P/7Ce7yEgsS9gAEBAYLDwcP6/D2C/4=",
+   "credit": "iNaturalist photo 483062642, CC0"
+  },
+  {
+   "id": "titik",
+   "name": "Titik",
+   "species": "dog",
+   "photo": "photos/titik.webp",
+   "focus": [
+    0.5,
+    0.507
+   ],
+   "size": 1.16,
+   "story": "Carries a stick everywhere, just in case.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 76,
+   "looks": "++vzBP/4/vH7DBQQ5Pv+/PoF/AYJ9gb1Awb4/OoR/QTt+/8E9PoP7gYBAhL7BQz65xMA6/n7CR8KBgUVBAAa7wEWBv0DAA4L8Q319vQA+fn46fkLGQDyBwD0CPUMEPkGBPsDBv/0/QIADQP5+vj7+woF/v4MEvsBAwYX//j/DPw=",
+   "credit": "iNaturalist photo 166834594, CC0"
+  },
+  {
+   "id": "senja",
+   "name": "Senja",
+   "species": "dog",
+   "photo": "photos/senja.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.497,
+   "story": "Runs in circles when the leash comes out.",
+   "need": "Soft food while recovering",
+   "goal": 120,
+   "raised": 0,
+   "looks": "/gwLCwILA/oc7gUC9gj/CAL39PcDCQYI+QPx9fb+D+cL+BEH/v0FBggK+/jf8vH2+/UHCwTrAfkKAPn5G/798gn3EP0I5v74/fz5Ae3+7Qj87/sFDukE/AL7CQH6AxH8+AH0/foBBOr9DQoBIPfvAwwE9Qj1/QT++ub39PML+fg=",
+   "credit": "iNaturalist photo 48138102, CC0"
+  },
+  {
+   "id": "biskut",
+   "name": "Biskut",
+   "species": "dog",
+   "photo": "photos/biskut.webp",
+   "focus": [
+    0.5,
+    0.429
+   ],
+   "size": 0.493,
+   "story": "Leans on people. Heavily.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 76,
+   "looks": "/gf5AADuB/X27P8YBhr2/QYKBPf2CPwN//v1DvcIDwL18fH4CQTqAfIJ8g73+wr6BxIA8g37+gb5/PALAQQHA/wJBwYLGAAI//3tAgsOEvYV8f8KBfjzCP7qDPEF/PUFDQgX8PgI9/QF/wr0BvwGDvf/+v4Y+Rz55fUB+AD99QA=",
+   "credit": "iNaturalist photo 523836158, CC0"
+  },
+  {
+   "id": "jagung",
+   "name": "Jagung",
+   "species": "dog",
+   "photo": "photos/jagung.webp",
+   "focus": [
+    0.5,
+    0.429
+   ],
+   "size": 0.493,
+   "story": "Runs in circles when the leash comes out.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 54,
+   "looks": "6PPx+g0NEfsL/RL0CwH79vYM9e/r//wJCAz79xAK7QL7BfED/gsO9fj2A/n2/wD+Egv+BQkPAP4BBuzl+QQE/BMMAf/xFvv3/A0BExTzB/gLDAwN9//6Gv3/AgQL+gcA/f0V+u8D+QoCAPzxBf/x/AsO5gX3DhP1AAb28A34BhA=",
+   "credit": "iNaturalist photo 678877874, CC0"
+  },
+  {
+   "id": "gula",
+   "name": "Gula",
+   "species": "dog",
+   "photo": "photos/gula.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 0.821,
+   "story": "Leans on people. Heavily.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 18,
+   "looks": "/vj+EP4IBPcJ+BEH6Pzx8/n0/AED9f7+AQMCBvER9fUA8v8I9gEOCg71+AP79v/76fr58QDsAxQC/PcM/gAd9hQFHPcMDf8TAwrsB+709fzv+v0EEP8U9QwBAfoK/w/++Ajy+vvs+fL7FPn2E+3w+xUG8/wFDwD2BPcF/vcOD/s=",
+   "credit": "iNaturalist photo 57276525, CC0"
+  },
+  {
+   "id": "ranger",
+   "name": "Ranger",
+   "species": "dog",
+   "photo": "photos/ranger.webp",
+   "focus": [
+    0.5,
+    0.493
+   ],
+   "size": 0.986,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 0,
+   "looks": "/A0H9gDp9A4LExEJ6gvx8wUB9foE/hMRCg7n+P32BPQD/Pfw+gH++QANCwAZ/QYJCBv8DALt8AcK+f3zCf4B5/ED+w4A///5Dfz8AfkQBfb35fsJAv4EAwDyEQb4GgAEA/sICgoD/PEB+wD49vb8GwQS+wP5CQcGAf8W6vv4CAw=",
+   "credit": "iNaturalist photo 524683723, CC0"
+  },
+  {
+   "id": "tango",
+   "name": "Tango",
+   "species": "dog",
+   "photo": "photos/tango.webp",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "size": 1.095,
+   "story": "Sits politely and stares at your lunch.",
+   "need": "Food for two months",
+   "goal": 180,
+   "raised": 108,
+   "looks": "Cv0F7ADw9f/9BAsD7/n4+e/88f8V9hwG+BLq9fj5/e389fvrAfD7Bv8BBgYL9/YLCRD6AAHs9g3/Cf79/vsD7vH9Cf4F/AYB/PzxAOwR8Pf96/sJDPMH9x35Dwb7FgX+9/72+v36BeMSC/z1Ce75BQsICfn4AvQB9vD6/vEKFQM=",
+   "credit": "iNaturalist photo 705396012, CC0"
+  },
+  {
+   "id": "emas",
+   "name": "Emas",
+   "species": "dog",
+   "photo": "photos/emas.webp",
+   "focus": [
+    0.5,
+    0.571
+   ],
+   "size": 0.657,
+   "story": "Thinks every puddle is a pool.",
+   "need": "Food for a month",
+   "goal": 90,
+   "raised": 9,
+   "looks": "4wj/CwX6Bvf3FQb1/AMGAgMI8QAA7wkSAwMDCBcJCeb8AgH9AQH+AAYTBBr0AP/3D/QD+gL3BxP+/wgB/PYZ//4JFw/4Egj/AAADDggLCQUG/PoQ+fkIDg/6Ev0D9AIDA/AS8PAFCvzfChb//BHwBvoHARQDDwX8CfIH7g/1+w8=",
+   "credit": "iNaturalist photo 457325440, CC0"
+  },
+  {
+   "id": "hujan",
+   "name": "Hujan",
+   "species": "dog",
+   "photo": "photos/hujan.webp",
+   "focus": [
+    0.5,
+    0.493
+   ],
+   "size": 1.314,
+   "story": "Carries a stick everywhere, just in case.",
+   "need": "Special diet for a month",
+   "goal": 150,
+   "raised": 127,
+   "looks": "BvkEAff7/wQMDw326QT+//UE9wcP9gUP+hP18OoP/O0N8gfz7Pn/BQH9CQ8K+v0D/vsCDfXm+/8DBwb8Dv4X8/j3BQHx8f8GABQFEe4D9v318fYMB/sJ/AYFDAQGEQb85QPrAAHwEPP4BAoBEPLqCRYN8wDvCvz+BO0J8QsO/v0=",
+   "credit": "iNaturalist photo 344982006, CC0"
+  }
+ ]
+}

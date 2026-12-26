@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kembar: your pet has a twin in a shelter</title>
+<meta name="description" content="Show a photo of your cat or dog, meet the shelter animal that looks most like it, and buy it a meal.">
+<meta name="theme-color" content="#2a1650">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="./" aria-label="Kembar, start"><svg viewBox="0 0 44 26" aria-hidden="true"><path d="M2 25V6l6 5h6l6-5v19z"/><path class="b" d="M24 25V6l6 5h6l6-5v19z"/></svg>Kembar</a>
+  <nav><a href="shelter.html" data-t="setup">For shelters</a><button id="lang" type="button" class="quiet">BM</button></nav>
+</header>
+
+<main>
+  <section class="stage" id="stage" data-state="start">
+    <div class="say">
+      <h1 data-t="h1">Your pet has a twin in a shelter.</h1>
+      <p data-t="lead">Show us your cat or dog. We find the shelter animal that looks most like them, and you can buy it a meal.</p>
+    </div>
+
+    <div class="pair" id="pair">
+      <div class="half mine">
+        <label class="slot" id="slot" tabindex="0">
+          <input type="file" id="file" accept="image/*" hidden>
+          <span class="plus" aria-hidden="true"></span><b data-t="add">Add a photo of your pet</b><small data-t="drop">or drop it here</small>
+        </label>
+        <canvas id="me" hidden></canvas><div class="cells" id="cells" aria-hidden="true"></div><span class="tag" data-t="yours">Yours</span>
+      </div>
+      <div class="half theirs"><img id="twin" alt=""><span class="tag" id="twinTag"></span></div>
+    </div>
+
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <progress id="prog" max="1" value="0" hidden></progress>
+    <div class="fix" id="fix" hidden></div>
+    <p class="priv" data-t="priv">Your photo stays on this device. Nothing is uploaded.</p>
+    <div class="try"><span data-t="try">No pet at hand? Borrow one:</span><div id="samples"></div></div>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <div class="who">
+      <h2 id="meet" tabindex="-1"></h2>
+      <p class="close" id="close"></p>
+      <p id="story"></p>
+      <div class="need"><p id="need"></p><div class="track"><i id="fill"></i></div><small id="raised"></small></div>
+    </div>
+    <form class="give" id="give">
+      <h3 id="giveT"></h3>
+      <div class="often" role="group"><label><input type="radio" name="often" value="once" checked><span data-t="once">Once</span></label><label><input type="radio" name="often" value="month"><span data-t="month">Every month</span></label></div>
+      <div class="gifts" id="gifts"></div>
+      <button class="main" id="go"></button>
+      <small id="goes"></small>
+    </form>
+    <div class="also"><h3 data-t="also">Also close</h3><div id="more"></div><button class="quiet line" id="again" type="button" data-t="again">Try another photo</button></div>
+  </section>
+
+  <section class="how">
+    <h2>Why a twin?</h2>
+    <p class="big">A donate button asks for help for strangers. A twin is not a stranger.</p>
+    <dl>
+      <div><dt>No server, no bill</dt><dd>The page is a folder of files. The matcher runs on the visitor’s own phone, so on a free static host a thousand visitors cost nothing.</dd></div>
+      <div><dt>Help goes where it is needed</dt><dd>People own different pets, so attention spreads over many animals. When two are almost equally close, the one with the bigger open need comes first.</dd></div>
+      <div><dt>Nothing to fake</dt><dd>There are no accounts, votes or public counters. Money goes to the shelter’s own payment page, and only the shelter updates what was raised.</dd></div>
+    </dl>
+    <a class="main link" href="shelter.html">Set it up for your shelter</a>
+  </section>
+</main>
+<footer><p id="demoNote"></p><p>Open source under Apache 2.0. Model and photo credits: <a href="credits.html">credits</a>.</p></footer>
+
+<dialog id="pay"><h2 id="payH"></h2><p id="payP"></p><div class="row"><button class="main" id="payGo"></button><button class="quiet line" id="payNo" data-t="cancel">Not now</button></div></dialog>
+<dialog id="thanks"><canvas id="card" width="1080" height="1350"></canvas><div><h2 id="thH"></h2><p id="thP"></p><div class="row"><button class="main" id="share"></button><button class="quiet line" id="remind" data-t="remind">Remind me every month</button><button class="quiet" id="thNo" aria-label="Close">✕</button></div></div></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
