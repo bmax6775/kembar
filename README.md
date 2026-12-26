@@ -6,6 +6,8 @@ A visitor shows a photo of their own cat or dog. The page finds the shelter anim
 
 **Not proven yet:** nobody has donated through Kembar. The checkout in the demo is simulated; the demo animals are real CC0 photos with invented names, stories and needs.
 
+**Try it now:** https://bmax6775.github.io/kembar/app/
+
 ## Use it
 
 | I want to | Do this |
